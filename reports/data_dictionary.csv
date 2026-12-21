@@ -1,0 +1,31 @@
+No.,Feature,Group,Measurement,Description,Type,Min,Max,Mean
+1,mean radius,Mean,radius,Mean value of mean of distances from the nucleus centre to points on its perimeter,float64,6.981,28.11,14.12729
+2,mean texture,Mean,texture,Mean value of standard deviation of gray-scale values,float64,9.71,39.28,19.28965
+3,mean perimeter,Mean,perimeter,Mean value of perimeter of the nucleus,float64,43.79,188.5,91.96903
+4,mean area,Mean,area,Mean value of area of the nucleus,float64,143.5,2501.0,654.8891
+5,mean smoothness,Mean,smoothness,Mean value of local variation in radius lengths,float64,0.05263,0.1634,0.09636
+6,mean compactness,Mean,compactness,Mean value of Perimeter^2 / area - 1.0,float64,0.01938,0.3454,0.10434
+7,mean concavity,Mean,concavity,Mean value of severity of concave portions of the contour,float64,0.0,0.4268,0.0888
+8,mean concave points,Mean,concave points,Mean value of number of concave portions of the contour,float64,0.0,0.2012,0.04892
+9,mean symmetry,Mean,symmetry,Mean value of symmetry of the nucleus,float64,0.106,0.304,0.18116
+10,mean fractal dimension,Mean,fractal dimension,Mean value of coastline approximation - 1 (contour roughness),float64,0.04996,0.09744,0.0628
+11,radius error,Standard Error,radius,Standard error of mean of distances from the nucleus centre to points on its perimeter,float64,0.1115,2.873,0.40517
+12,texture error,Standard Error,texture,Standard error of standard deviation of gray-scale values,float64,0.3602,4.885,1.21685
+13,perimeter error,Standard Error,perimeter,Standard error of perimeter of the nucleus,float64,0.757,21.98,2.86606
+14,area error,Standard Error,area,Standard error of area of the nucleus,float64,6.802,542.2,40.33708
+15,smoothness error,Standard Error,smoothness,Standard error of local variation in radius lengths,float64,0.00171,0.03113,0.00704
+16,compactness error,Standard Error,compactness,Standard error of Perimeter^2 / area - 1.0,float64,0.00225,0.1354,0.02548
+17,concavity error,Standard Error,concavity,Standard error of severity of concave portions of the contour,float64,0.0,0.396,0.03189
+18,concave points error,Standard Error,concave points,Standard error of number of concave portions of the contour,float64,0.0,0.05279,0.0118
+19,symmetry error,Standard Error,symmetry,Standard error of symmetry of the nucleus,float64,0.00788,0.07895,0.02054
+20,fractal dimension error,Standard Error,fractal dimension,Standard error of coastline approximation - 1 (contour roughness),float64,0.00089,0.02984,0.00379
+21,worst radius,Worst,radius,Worst (largest mean of the three largest values) of mean of distances from the nucleus centre to points on its perimeter,float64,7.93,36.04,16.26919
+22,worst texture,Worst,texture,Worst (largest mean of the three largest values) of standard deviation of gray-scale values,float64,12.02,49.54,25.67722
+23,worst perimeter,Worst,perimeter,Worst (largest mean of the three largest values) of perimeter of the nucleus,float64,50.41,251.2,107.26121
+24,worst area,Worst,area,Worst (largest mean of the three largest values) of area of the nucleus,float64,185.2,4254.0,880.58313
+25,worst smoothness,Worst,smoothness,Worst (largest mean of the three largest values) of local variation in radius lengths,float64,0.07117,0.2226,0.13237
+26,worst compactness,Worst,compactness,Worst (largest mean of the three largest values) of Perimeter^2 / area - 1.0,float64,0.02729,1.058,0.25427
+27,worst concavity,Worst,concavity,Worst (largest mean of the three largest values) of severity of concave portions of the contour,float64,0.0,1.252,0.27219
+28,worst concave points,Worst,concave points,Worst (largest mean of the three largest values) of number of concave portions of the contour,float64,0.0,0.291,0.11461
+29,worst symmetry,Worst,symmetry,Worst (largest mean of the three largest values) of symmetry of the nucleus,float64,0.1565,0.6638,0.29008
+30,worst fractal dimension,Worst,fractal dimension,Worst (largest mean of the three largest values) of coastline approximation - 1 (contour roughness),float64,0.05504,0.2075,0.08395
