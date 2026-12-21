@@ -1,0 +1,28 @@
+DATA QUALITY SUMMARY - Wisconsin Diagnostic Breast Cancer (WDBC)
+================================================================
+Rows (samples): 569
+Predictor columns: 30
+Total missing values: 0
+Duplicate rows: 0
+Non-numeric predictors: none
+
+Target mapping: 0 = malignant, 1 = benign
+Class counts:
+  0 (malignant): 212 (37.3%)
+  1 (benign): 357 (62.7%)
+
+Value ranges (min -> max) for key features:
+  mean radius: 6.9810 -> 28.1100
+  mean area: 143.5000 -> 2501.0000
+  mean smoothness: 0.0526 -> 0.1634
+  worst area: 185.2000 -> 4254.0000
+
+Features containing exact zeros (kept as-is, no values altered):
+  mean concavity: 13 zeros
+  mean concave points: 13 zeros
+  concavity error: 13 zeros
+  concave points error: 13 zeros
+  worst concavity: 13 zeros
+  worst concave points: 13 zeros
+
+Note: no rows were removed, imputed or rescaled in this step.
