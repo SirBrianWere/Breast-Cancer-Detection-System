@@ -29,7 +29,8 @@ def train_model():
 
     # Create the Random Forest Classifier
     model = RandomForestClassifier(
-        n_estimators=100,
+        n_estimators=300,
+        class_weight="balanced",
         random_state=42
     )
 
